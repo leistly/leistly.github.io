@@ -24,6 +24,11 @@ A responsive personal portfolio website built for the **Skills Showcase Challeng
 
 ![Portfolio Dark Mode](assets/dark.png)
 ![Portfolio Light Mode](assets/light.png)
+![Portfolio Projects](assets/projects.png)
+![Portfolio Repositories](assets/repositories.png)
+![Portfolio About](assets/about.png)
+![Portfolio Contact](assets/contact.png)
+![Portfolio Responsive](assets/responsive.png)
 
 
 ## Setup Instructions
