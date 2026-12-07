@@ -189,19 +189,29 @@ async function loadGitHubRepos(username) {
 
 loadGitHubRepos(portfolio.githubUsername);
 
-// 4. Contact Form Submission (Real email delivery via Web3Forms)
+// 4. Contact Form Submission (Real email delivery via Web3Forms, inline feedback only)
 const contactForm = document.getElementById('contact-form');
 const formAlert = document.getElementById('form-alert');
 const formAlertText = document.getElementById('form-alert-text');
+const formAlertIcon = formAlert.querySelector('span');
+
+function showFormStatus(isSuccess, htmlMessage) {
+  formAlertIcon.textContent = isSuccess ? '✓' : '!';
+  formAlert.style.borderColor = isSuccess ? '' : '#ef4444';
+  formAlertText.innerHTML = htmlMessage;
+  formAlert.hidden = false;
+}
 
 contactForm.addEventListener('submit', async (e) => {
   e.preventDefault();
+  formAlert.hidden = true;
+
   const name = document.getElementById('sender-name').value.trim();
   const email = document.getElementById('sender-email').value.trim();
   const message = document.getElementById('sender-message').value.trim();
 
   if (!name || !email || !message || !email.includes('@')) {
-    alert('Please fill out your name, a valid email address, and your message.');
+    showFormStatus(false, '<strong>Missing details.</strong> Please enter your name, a valid email address, and a message.');
     return;
   }
 
@@ -224,14 +234,22 @@ contactForm.addEventListener('submit', async (e) => {
 
     const result = await response.json();
     if (result.success) {
-      formAlertText.innerHTML = `<strong>Message sent!</strong> Thank you, ${name}. Your message has been delivered and I'll reply to ${email} soon.`;
-      formAlert.hidden = false;
+      showFormStatus(
+        true,
+        `<strong>Message sent!</strong> Thank you, ${name}. Your message has been delivered and I'll get back to you at ${email} soon.`
+      );
       contactForm.reset();
     } else {
-      alert('Unable to send message right now. Please email me directly at leistlygrace.dultra@nmsc.edu.ph.');
+      showFormStatus(
+        false,
+        '<strong>Could not send message.</strong> Please email me directly at <a href="mailto:leistlygrace.dultra@nmsc.edu.ph">leistlygrace.dultra@nmsc.edu.ph</a>.'
+      );
     }
   } catch {
-    alert('Network error. Please email me directly at leistlygrace.dultra@nmsc.edu.ph.');
+    showFormStatus(
+      false,
+      '<strong>Network error.</strong> Please email me directly at <a href="mailto:leistlygrace.dultra@nmsc.edu.ph">leistlygrace.dultra@nmsc.edu.ph</a>.'
+    );
   } finally {
     submitBtn.disabled = false;
     submitBtn.innerHTML = 'Send Message <span aria-hidden="true" class="arrow">→</span>';
