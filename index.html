@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Leistly Grace Dultra — Information Technology student portfolio, selected projects, and web development." />
+  <title>Leistly Grace Dultra — IT Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2315803d'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='system-ui,sans-serif' font-weight='700' font-size='28'%3ELG%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav aria-label="Main navigation" class="container nav">
+      <a class="brand" href="#home">
+        <span aria-hidden="true" class="brand-mark">LG</span>
+        <span class="brand-name">leistly<span>.dev</span></span>
+      </a>
+      <div class="nav-right">
+        <div class="nav-links">
+          <a aria-current="location" class="active" href="#home">home</a>
+          <a href="#projects">projects</a>
+          <a href="#about">about</a>
+          <a href="#contact">contact</a>
+        </div>
+        <button aria-label="Toggle dark mode" class="theme-toggle" id="theme-toggle" title="Switch color theme" type="button">
+          <svg aria-hidden="true" class="icon-moon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg aria-hidden="true" class="icon-sun" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" x2="12" y1="1" y2="3"></line>
+            <line x1="12" x2="12" y1="21" y2="23"></line>
+            <line x1="4.22" x2="5.64" y1="4.22" y2="5.64"></line>
+            <line x1="18.36" x2="19.78" y1="18.36" y2="19.78"></line>
+            <line x1="1" x2="3" y1="12" y2="12"></line>
+            <line x1="21" x2="23" y1="12" y2="12"></line>
+            <line x1="4.22" x2="5.64" y1="19.78" y2="18.36"></line>
+            <line x1="18.36" x2="19.78" y1="5.64" y2="4.22"></line>
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container" id="main">
+    <!-- HOME / HERO -->
+    <section aria-labelledby="hero-title" class="hero" id="home">
+      <div>
+        <div class="availability hero-anim">
+          <span class="status-dot"></span> Open to IT internship opportunities
+        </div>
+        <p class="greeting hero-anim hero-anim-delay-1">Hello, Visitor! My name is</p>
+        <h1 class="hero-anim hero-anim-delay-1" id="hero-title">Leistly Grace <span>Dultra.</span></h1>
+        <p class="hero-copy hero-anim hero-anim-delay-2">
+          I'm a Bachelor of Science in Information Technology student interested in web development, system development, and building practical digital solutions.
+        </p>
+        <p class="hero-copy hero-anim hero-anim-delay-2">
+          I enjoy creating functional, user-friendly applications while continuously improving my technical skills.
+        </p>
+        <div class="actions hero-anim hero-anim-delay-3">
+          <a class="button" href="#projects">View projects <span aria-hidden="true" class="arrow">→</span></a>
+          <a class="button secondary" href="#contact">Get in touch <span aria-hidden="true" class="arrow">→</span></a>
+          <a class="button secondary" hidden href="#" id="cv-link">View CV <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+
+      <aside aria-label="Profile at a glance" class="hero-art hero-anim hero-anim-delay-2">
+        <div class="profile-top">
+          <div class="monogram">
+            <img alt="Leistly Grace Dultra" id="profile-photo" src="assets/profile.png" />
+            <span hidden id="profile-initials">LG</span>
+          </div>
+          <div>
+            <span class="eyebrow">Profile</span>
+            <strong>4th Year IT Student</strong>
+          </div>
+        </div>
+        <dl class="profile-facts">
+          <div>
+            <dt>Degree</dt>
+            <dd>BS Information Technology</dd>
+          </div>
+          <div>
+            <dt>University</dt>
+            <dd>University Of Northwestern Mindanao</dd>
+          </div>
+        </dl>
+        <a class="profile-project" href="#projects">
+          <span>Featured project · VisiTour</span>
+          <span aria-hidden="true" class="arrow">↗</span>
+        </a>
+      </aside>
+    </section>
+
+    <!-- PROJECTS -->
+    <section aria-labelledby="projects-title" class="section projects" id="projects">
+      <div class="section-head reveal">
+        <h2 id="projects-title">Things I've Built</h2>
+        <span class="eyebrow">01 / Selected work</span>
+      </div>
+
+      <!-- PROJECT 1: VISITOUR -->
+      <div class="project-item reveal">
+        <article class="project-card">
+          <div class="project-visual">
+            <div class="window">
+              <div aria-hidden="true" class="window-bar">
+                <i></i><i></i><i></i><span>visitour.argy.host</span>
+              </div>
+              <div class="project-preview">
+                <div class="preview-placeholder" id="preview-placeholder">
+                  <svg aria-hidden="true" fill="none" viewBox="0 0 48 48">
+                    <circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="1.5"></circle>
+                    <ellipse cx="24" cy="24" rx="18" ry="8" stroke="currentColor" stroke-width="1.5" transform="rotate(-24 24 24)"></ellipse>
+                    <path d="M24 6c-10 9-10 27 0 36m0-36c10 9 10 27 0 36" stroke="currentColor" stroke-width="1.2"></path>
+                    <circle cx="37" cy="16" fill="currentColor" r="3"></circle>
+                  </svg>
+                  <strong>VisiTour</strong>
+                  <small>360° Virtual Walkthroughs</small>
+                </div>
+                <img alt="Screenshot of the VisiTour web application" hidden id="visitour-image" />
+              </div>
+            </div>
+            <div class="visual-caption">
+              <span>Project 01 · Capstone</span>
+              <span>360° virtual tour</span>
+            </div>
+          </div>
+
+          <div class="project-info">
+            <div class="project-meta">
+              <span class="project-label">2026 · Capstone project</span>
+              <span class="live" hidden id="live-status"><span class="status-dot"></span> LIVE</span>
+            </div>
+            <h3>VisiTour</h3>
+            <p class="project-role">Project Manager / Developer</p>
+            <p class="project-description">
+              A web-based 360° virtual tour platform developed for Quality Beach Resort, designed to improve online property exploration and spatial visualization.
+            </p>
+            <p class="project-description project-contribution">
+              I served as the Project Manager and developed the iPhone-based guided panorama capture and stitching component for creating 360° virtual tour panoramas.
+            </p>
+            <ul aria-label="VisiTour technologies" class="tags">
+              <li>PHP</li><li>JavaScript</li><li>MySQL</li><li>HTML</li><li>CSS</li><li>Python</li><li>Hugin</li><li>Pannellum</li>
+            </ul>
+            <div class="project-links">
+              <a href="#visitour-details" id="details-link">Project details <span aria-hidden="true" class="arrow">→</span></a>
+              <a class="demo-pill" hidden href="#" id="visitour-link" rel="noopener noreferrer" target="_blank">Live demo ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <details class="project-details" id="visitour-details">
+          <summary>About the project &amp; my contributions</summary>
+          <div class="details-body">
+            <div>
+              <h3>VisiTour: Enhancing Hospitality Marketing and Spatial Visualization Through 360° Virtual Walkthroughs</h3>
+              <p>A collaborative capstone project that enables guests to explore resort facilities interactively and gives administrators tools to manage virtual tours and related content.</p>
+              <ul>
+                <li>Interactive 360° scenes and navigation hotspots</li>
+                <li>Rental package information and scene-based facility pricing</li>
+                <li>Guest ratings, reviews, and content moderation</li>
+                <li>Guided image capture and automated panorama stitching</li>
+              </ul>
+            </div>
+            <div>
+              <h3>My Contributions</h3>
+              <ul>
+                <li><strong>Project Management:</strong> Led milestone planning, task coordination, and documentation for the collaborative VisiTour capstone project.</li>
+                <li><strong>Guided Panorama Capture:</strong> Built the iPhone-based guided capture workflow to support structured collection of overlapping images.</li>
+                <li><strong>Panorama Stitching:</strong> Engineered the Python and Hugin stitching pipeline to process captured images into 360° panoramas.</li>
+              </ul>
+            </div>
+          </div>
+        </details>
+      </div>
+
+      <!-- PROJECT 2: CONCERTHUB -->
+      <div class="project-item reveal">
+        <article class="project-card">
+          <div class="project-visual">
+            <div class="window">
+              <div aria-hidden="true" class="window-bar">
+                <i></i><i></i><i></i><span>concerthub.argy.host</span>
+              </div>
+              <div class="project-preview">
+                <div class="preview-placeholder" id="concerthub-placeholder">
+                  <svg aria-hidden="true" fill="none" viewBox="0 0 48 48">
+                    <path d="M8 15a2 2 0 0 1 2-2h28a2 2 0 0 1 2 2v5a4 4 0 0 0 0 8v5a2 2 0 0 1-2 2H10a2 2 0 0 1-2-2v-5a4 4 0 0 0 0-8v-5Z" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5"></path>
+                    <line stroke="currentColor" stroke-dasharray="2.5 2.5" stroke-linecap="round" stroke-width="1.5" x1="30" x2="30" y1="14" y2="34"></line>
+                    <path d="M14 21h10M14 27h7" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"></path>
+                  </svg>
+                  <strong>ConcertHub</strong>
+                  <small>Concert Ticketing &amp; Event Platform</small>
+                </div>
+                <img alt="Screenshot of the ConcertHub web application" hidden id="concerthub-image" />
+              </div>
+            </div>
+            <div class="visual-caption">
+              <span>Project 02 · Web Platform</span>
+              <span>Ticketing &amp; Events</span>
+            </div>
+          </div>
+
+          <div class="project-info">
+            <div class="project-meta">
+              <span class="project-label">2026 · Full-stack web platform</span>
+              <span class="live" hidden id="concerthub-live-status"><span class="status-dot"></span> LIVE</span>
+            </div>
+            <h3>ConcertHub</h3>
+            <p class="project-role">Full-Stack Web Developer</p>
+            <p class="project-description">
+              A full-stack concert ticketing and event management platform designed to streamline event discovery, ticket reservations, digital pass generation, and venue entry validation.
+            </p>
+            <p class="project-description project-contribution">
+              Engineered three role-based portals for customers, event organizers, and administrators, complete with reservation locking, gate check-in scanning, and automated email verification.
+            </p>
+            <ul aria-label="ConcertHub technologies" class="tags">
+              <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>PHP</li><li>MySQL</li><li>PHPMailer</li>
+            </ul>
+            <div class="project-links">
+              <a href="#concerthub-details" id="concerthub-details-link">Project details <span aria-hidden="true" class="arrow">→</span></a>
+              <a class="demo-pill" hidden href="#" id="concerthub-link" rel="noopener noreferrer" target="_blank">Live demo ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <details class="project-details" id="concerthub-details">
+          <summary>System features &amp; technical architecture</summary>
+          <div class="details-body">
+            <div>
+              <h3>End-to-End Concert Ticketing &amp; Venue Operations</h3>
+              <p>Built to manage the full live-event lifecycle—from organizer event publishing and venue map uploads to customer checkout and real-time gate scanning.</p>
+              <ul>
+                <li>Customer booking flow with reservation locking, digital passes, and itemized receipts</li>
+                <li>Organizer portal with event creation, payout tracking, and live ticket scanner</li>
+                <li>Admin dashboard for user/organizer verification, ticket support, and audit logs</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Technical Highlights</h3>
+              <ul>
+                <li><strong>Role-Based Architecture:</strong> Modular PHP and MySQL backend separating customer, organizer, and admin workflows with session and token authentication.</li>
+                <li><strong>Transactional Workflows:</strong> Integrated PHPMailer for SMTP account verification and password resets, paired with SweetAlert2 for interactive checkout and scanner feedback.</li>
+              </ul>
+            </div>
+          </div>
+        </details>
+      </div>
+
+      <!-- GITHUB REPOSITORIES -->
+      <div class="github-subsection reveal">
+        <div class="github-head">
+          <div>
+            <span class="eyebrow">GitHub API Integration</span>
+            <h3>Latest Public Repositories</h3>
+          </div>
+        </div>
+        <div aria-live="polite" class="repo-grid" id="repo-grid">
+          <div class="repo-status">Loading repositories from GitHub...</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section aria-labelledby="about-title" class="section lined reveal" id="about">
+      <div class="section-head">
+        <h2 id="about-title">A Little About Me</h2>
+        <span class="eyebrow">02 / About</span>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p>
+            I'm Leistly Grace Dultra, currently pursuing a Bachelor of Science in Information Technology at the University Of Northwestern Mindanao. I'm interested in developing practical and accessible web applications, with a focus on clean design, continuous learning, and solving problems through technology.
+          </p>
+          <p>
+            In our capstone project, VisiTour, I served as the Project Manager and developed the iPhone-based guided panorama capture and stitching component used to produce 360° virtual tour panoramas. This experience allowed me to combine project management with hands-on system development.
+          </p>
+          <p>
+            I'm looking for opportunities in the IT industry where I can learn, contribute, and continue developing my skills.
+          </p>
+        </div>
+        <div>
+          <h3 class="skills-title">Technologies used in my projects</h3>
+          <ul aria-label="Core technologies" class="tags">
+            <li>HTML5</li><li>CSS3</li><li>JavaScript (ES6+)</li><li>PHP</li><li>MySQL</li><li>Python</li><li>Git &amp; GitHub</li><li>Responsive Design</li>
+          </ul>
+          <div class="education-card">
+            <span class="eyebrow">Education</span>
+            <strong>University Of Northwestern Mindanao</strong>
+            <p>Bachelor of Science in Information Technology</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section aria-labelledby="contact-title" class="section lined reveal" id="contact">
+      <div class="contact-panel">
+        <div>
+          <div class="section-head">
+            <span class="eyebrow">03 / Contact</span>
+            <h2 id="contact-title">Let's Connect</h2>
+          </div>
+          <p class="contact-copy">
+            Open to IT &amp; web development internship opportunities, collaborations, and conversations about technology. Send a message using the form or reach out directly via email.
+          </p>
+          <div class="contact-direct">
+            <div>
+              <span class="eyebrow">Direct Email</span>
+              <a href="mailto:leistlygrace.dultra@nmsc.edu.ph" id="email-link">leistlygrace.dultra@nmsc.edu.ph ↗</a>
+            </div>
+            <div>
+              <span class="eyebrow">GitHub</span>
+              <a href="https://github.com/leistly" rel="noopener noreferrer" target="_blank">github.com/leistly ↗</a>
+            </div>
+            <div>
+              <span class="eyebrow">Status</span>
+              <span>Available for Internship · 2026</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="sender-name">Full Name</label>
+            <input id="sender-name" name="name" placeholder="e.g., Juan Dela Cruz" required type="text" />
+          </div>
+          <div class="form-group">
+            <label for="sender-email">Email Address</label>
+            <input id="sender-email" name="email" placeholder="e.g., juan@example.com" required type="email" />
+          </div>
+          <div class="form-group">
+            <label for="sender-message">Message</label>
+            <textarea id="sender-message" name="message" placeholder="Write your message, internship inquiry, or feedback..." required></textarea>
+          </div>
+          <button class="button" type="submit">
+            Send Message <span aria-hidden="true" class="arrow">→</span>
+          </button>
+          <div aria-live="polite" class="form-alert" hidden id="form-alert" role="status">
+            <span aria-hidden="true">✓</span>
+            <div id="form-alert-text"></div>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> Leistly Grace Dultra.</span>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
