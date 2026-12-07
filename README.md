@@ -20,6 +20,12 @@ A responsive personal portfolio website built for the **Skills Showcase Challeng
 * **Dynamic GitHub Repositories:** Fetches and displays latest public repositories from `@leistly` via the GitHub REST API.
 * **Interactive Contact Form:** Includes client-side validation, inline status alerts, and live email delivery.
 
+## Screenshots
+
+![Portfolio Dark Mode](assets/portfolio-dark.png)
+![Portfolio Light Mode](assets/portfolio-light.png)
+
+
 ## Setup Instructions
 
 1. **Clone or download the repository:**
