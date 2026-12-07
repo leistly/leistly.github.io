@@ -189,12 +189,12 @@ async function loadGitHubRepos(username) {
 
 loadGitHubRepos(portfolio.githubUsername);
 
-// 4. Contact Form Submission with Success Alert
+// 4. Contact Form Submission (Real email delivery via Web3Forms)
 const contactForm = document.getElementById('contact-form');
 const formAlert = document.getElementById('form-alert');
 const formAlertText = document.getElementById('form-alert-text');
 
-contactForm.addEventListener('submit', (e) => {
+contactForm.addEventListener('submit', async (e) => {
   e.preventDefault();
   const name = document.getElementById('sender-name').value.trim();
   const email = document.getElementById('sender-email').value.trim();
@@ -205,10 +205,37 @@ contactForm.addEventListener('submit', (e) => {
     return;
   }
 
-  formAlertText.innerHTML = `<strong>Message sent!</strong> Thank you, ${name}. Your message has been received and I'll get back to you at ${email} soon.`;
-  formAlert.hidden = false;
-  alert(`Thank you, ${name}! Your message has been submitted successfully.`);
-  contactForm.reset();
+  const submitBtn = contactForm.querySelector('button[type="submit"]');
+  submitBtn.disabled = true;
+  submitBtn.textContent = 'Sending...';
+
+  try {
+    const response = await fetch('https://api.web3forms.com/submit', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify({
+        access_key: '7dfd3bc5-24c7-478b-b7f6-0b77c2a393db',
+        subject: `Portfolio Inquiry from ${name}`,
+        name,
+        email,
+        message
+      })
+    });
+
+    const result = await response.json();
+    if (result.success) {
+      formAlertText.innerHTML = `<strong>Message sent!</strong> Thank you, ${name}. Your message has been delivered and I'll reply to ${email} soon.`;
+      formAlert.hidden = false;
+      contactForm.reset();
+    } else {
+      alert('Unable to send message right now. Please email me directly at leistlygrace.dultra@nmsc.edu.ph.');
+    }
+  } catch {
+    alert('Network error. Please email me directly at leistlygrace.dultra@nmsc.edu.ph.');
+  } finally {
+    submitBtn.disabled = false;
+    submitBtn.innerHTML = 'Send Message <span aria-hidden="true" class="arrow">→</span>';
+  }
 });
 
 // 5. Accordion Auto-Open on Link Click & Scroll Reveal Animations
