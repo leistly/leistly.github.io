@@ -1,29 +1,27 @@
 # Leistly Grace Dultra — Personal IT Portfolio
 
-A responsive personal portfolio website built with semantic HTML5, CSS3, and Vanilla JavaScript to showcase my academic and full-stack web development projects.
+A responsive personal portfolio website built for the **Skills Showcase Challenge (Web Development Intern)** to showcase my web development projects, technical skills, and academic background.
 
-## Featured Projects
+## Live Deployed Website
 
-* **VisiTour** ([visitour.argy.host](https://visitour.argy.host)) — Web-based 360° virtual tour platform developed for Quality Beach Resort, featuring guided iPhone panorama capture and automated Python/Hugin stitching.
-* **ConcertHub** ([concerthub.argy.host](https://concerthub.argy.host)) — Full-stack concert ticketing and event management platform built with PHP and MySQL, featuring customer, organizer, and admin portals, digital passes, and gate check-in scanning.
+* **Live Portfolio:** [https://leistly.github.io](https://leistly.github.io)
 
-## Key Features & Bonuses
+## Technologies Used
 
-* **Responsive Layout:** Mobile-first design with sticky navigation, active scroll-spy highlighting, and keyboard skip links.
-* **Dark & Light Mode:** Theme switcher with system preference detection and `localStorage` persistence.
-* **GitHub REST API Integration:** Dynamically fetches and caches latest public repositories from `@leistly`.
-* **Interactive UI:** Scroll-reveal animations (`IntersectionObserver`), expandable project architecture panels, and client-side contact form validation.
+* **Frontend:** HTML5, CSS3 (Flexbox, CSS Grid, Custom Properties), Vanilla JavaScript (ES6+)
+* **APIs & Services:** GitHub REST API (with `localStorage` caching), Web3Forms API
+* **Deployment & Version Control:** Git, GitHub, GitHub Pages
 
-## Project Structure
+## Features
 
-```text
-Portfolio/
-├── assets/
-│   ├── profile.png
-│   ├── visitour.png
-│   └── concerthub.png
-|   └── cv.pdf
-├── index.html
-├── style.css
-├── script.js
-└── README.md
+* **Responsive Layout:** Adapts cleanly across mobile, tablet, and desktop screens with sticky navigation and active scroll-spy highlighting.
+* **Projects Showcase:** Highlights **VisiTour** (360° virtual tour capstone platform) and **ConcertHub** (full-stack concert ticketing system) with expandable technical architecture panels and live demo links.
+* **Dark / Light Mode Toggle:** Detects system color scheme preferences and persists user selection via `localStorage`.
+* **Dynamic GitHub Repositories:** Fetches and displays latest public repositories from `@leistly` via the GitHub REST API.
+* **Interactive Contact Form:** Includes client-side validation, inline status alerts, and live email delivery.
+
+## Setup Instructions
+
+1. **Clone or download the repository:**
+   ```bash
+   git clone [https://github.com/leistly/leistly.github.io.git](https://github.com/leistly/leistly.github.io.git)
